@@ -158,7 +158,7 @@ export default function GenerateQuestionModal({ opened, onClose, dispatch }) {
                     styles.generateButton,
                     { backgroundColor: theme.colors.primary },
                   ]}
-                  onPress={() => topics.trim() && onGenerate()}
+                  onPress={() => topics.trim() && handleGenerate()}
                 >
                   <Text style={[styles.generateButtonText, { color: "#fff" }]}>
                     Generate Questions
